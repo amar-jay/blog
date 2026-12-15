@@ -4,6 +4,11 @@ import PageLayout from "@/components/layout/Base.astro";
 import { getAllProjectsClient } from "@/utils/post";
 
 const projects = await getAllProjectsClient();
+projects.sort(
+	(a, b) =>
+		(a.data.featuredOrder ?? Number.MAX_SAFE_INTEGER) -
+		(b.data.featuredOrder ?? Number.MAX_SAFE_INTEGER),
+);
 
 /*
 import type { GetStaticPaths, InferGetStaticPropsType } from "astro";

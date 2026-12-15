@@ -38,6 +38,7 @@ const project = defineCollection({
 	schema: z.object({
 		title: z.string().min(5),
 		github: z.string().min(1),
+		featuredOrder: z.number().int().positive().optional(),
 		tags: z.array(z.string()).default([]).transform(removeDupsAndLowerCase),
 	}),
 });
