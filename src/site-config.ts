@@ -75,10 +75,6 @@ export const menuLinks: {
 		title: "Projects",
 		path: "/projects/",
 	},
-	{
-		title: "Books",
-		path: "/books/",
-	},
 ];
 
 // https://expressive-code.com/reference/configuration/
