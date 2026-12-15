@@ -13,29 +13,59 @@ const work: { desc: string; href?: string; title: string }[] = [
 	{
 		title: "Currently",
 		href: "#",
-		desc: "A student majoring Electrical & Electronics Engineering",
+		desc: "Electrical & Electronics Engineering student at Marmara University",
 	},
-  /*
+	{
+		title: "FEV Türkiye (late 2026)",
+		href: "https://www.fev.com/",
+		desc: "Embedded Linux, Fast DDS and CAN services for automotive controllers",
+	},
 	{
 		title: "Aymed Medikal Teknoloji (late 2025)",
 		href: "https://aymed.com/",
-		desc: "Interned briefly at Aymed during my final year long term internship",
+		desc: "STM32/FreeRTOS controller and PCB for a catheter welding machine",
 	},
-  */
 	{
 		title: "Uludogan Teknoloji (mid 2025)",
 		href: "https://uludogantech.com/",
-		desc: "Interned briefly at Uludogan during summer of 2025",
+		desc: "UAV development with PX4/ArduPilot, SITL and video streaming",
 	},
 	{
 		title: "Remora @ Teknopark (2024)",
 		href: "https://remora.com.tr/",
-		desc: "Interned briefly at Remora during my sophomore year",
+		desc: "Monitoring and embedded software for underwater ROVs",
 	},
 	{
 		title: "Software developer",
 		href: "#",
-		desc: "A freelance developer building web/mobile applications",
+		desc: "Freelance web and mobile application development",
+	},
+];
+
+const events: { date: string; desc: string; href: string; place: string; role: string }[] = [
+	{
+		role: "YTB Delegation Liaison",
+		desc: "Selected by YTB to accompany Ghana's Deputy Minister of Defence, handling coordination and interpretation with international defence industry representatives.",
+		place: "SAHA Expo, Istanbul",
+		date: "May 2026",
+		href: "https://sahaexpo.com/",
+	},
+];
+
+const research: { authors: string[]; href: string; title: string; venue: string; year: number }[] = [
+	{
+		title:
+			"FPGA-Based Deep Learning Framework for Liver and Tumor Segmentation in Edge Computing Environments",
+		href: "https://doi.org/10.1109/ACCESS.2026.3752693",
+		authors: [
+			"Sezen Bal",
+			"Abdel Manan Abdel Rahman",
+			"Alperen Şahin",
+			"İzemnur Budak",
+			"Hayriye Korkmaz",
+		],
+		venue: "IEEE Access",
+		year: 2026,
 	},
 ];
 ---
@@ -46,7 +76,7 @@ const work: { desc: string; href?: string; title: string }[] = [
 	transition:animate={fade({ duration: "0.4s" })}
 >
 	<section>
-		<div class='mb-6 inline-flex items-end gap-x-2'>
+		<div class='mb-4 inline-flex items-end gap-x-2'>
 			<div class='mb-auto'>
 				<img
 					alt='profile'
@@ -68,7 +98,7 @@ const work: { desc: string; href?: string; title: string }[] = [
 		<p class='space-y-1'>
 			<b>I'm Abdel Manan — most people call me Manan, or amar-jay online.</b>
 			<br />
-			recent EEE graduate, independent researcher, and a perennial student of engineering.
+			final-year EEE student, independent researcher, and a perennial student of engineering.
 			<br />
 			tinker with software, be it platform (web/mobile/desktop) or hardware (firmware/embedded/PCB design).
 			<br />
@@ -80,7 +110,7 @@ const work: { desc: string; href?: string; title: string }[] = [
 			trying my best to overcome my anxiety (my biggest obstacle) and to be a better communicator and
 			team player.
 			<br />
-			just graduated, AI seems to be taking over everything, so trying to set my compass in this world.
+			AI seems to be taking over everything, so trying to set my compass in this world.
 			<br />
 			I am open to any advice, mentorship or just a friendly chat. Please don't hesitate to reach out!
 		</p>
@@ -97,9 +127,9 @@ const work: { desc: string; href?: string; title: string }[] = [
 		</div>
 	</section>
 
-	<section class='mt-8'>
+	<section class='mt-6'>
 		<Title as='p'>Work</Title>
-		<dl class='space-y-4'>
+		<dl class='space-y-2'>
 			{
 				work.map(({ desc, title, href }) => (
 					<div class='flex flex-col gap-2 md:flex-row'>
@@ -116,5 +146,57 @@ const work: { desc: string; href?: string; title: string }[] = [
 				))
 			}
 		</dl>
+	</section>
+
+	<section class='mt-6'>
+		<Title as='p'>Research</Title>
+		<ul class='space-y-4'>
+			{
+				research.map(({ title, href, authors, venue, year }) => (
+					<li class='space-y-1'>
+						<p class='font-bold'>{title}</p>
+						<p class='text-sm'>{authors.join(", ")}</p>
+						<p class='text-sm opacity-75'>
+							<cite>{venue}</cite>, {year}
+							<a class='ml-6 inline-flex' href={href} rel='noopener noreferrer' target='_blank'>
+								<span class='blog-link inline-flex'> DOI </span>
+								<Icon
+									aria-hidden='true'
+									class='h-3 w-3 font-normal'
+									focusable='false'
+									name='mdi:arrow-top-right'
+								/>
+							</a>
+						</p>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<section class='mt-6'>
+		<Title as='p'>Events</Title>
+		<ul class='space-y-4'>
+			{
+				events.map(({ role, desc, place, date, href }) => (
+					<li class='space-y-1'>
+						<p class='font-bold'>{role}</p>
+						<p class='text-sm'>{desc}</p>
+						<p class='text-sm opacity-75'>
+							{place}, {date}
+							<a class='ml-6 inline-flex' href={href} rel='noopener noreferrer' target='_blank'>
+								<span class='blog-link inline-flex'>{new URL(href).hostname.replace(/^www\./, "")}</span>
+								<Icon
+									aria-hidden='true'
+									class='h-3 w-3 font-normal'
+									focusable='false'
+									name='mdi:arrow-top-right'
+								/>
+							</a>
+						</p>
+					</li>
+				))
+			}
+		</ul>
 	</section>
 </BaseLayout>

@@ -33,7 +33,12 @@ const { Content } = await projects.render();
 		{
 			projects.map((project) => (
 				<ProjectCard
-					sources={{ Github: project?.data.github }}
+					sources={{
+						"github.com": project.data.github,
+						...(project.data.website && {
+							[new URL(project.data.website).hostname.replace(/^www\./, "")]: project.data.website,
+						}),
+					}}
 					tags={project?.data.tags}
 					title={project?.data.title}
 				>

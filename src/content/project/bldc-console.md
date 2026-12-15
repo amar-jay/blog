@@ -5,6 +5,4 @@ tags: ["stm32", "motor-control", "freertos", "electron", "react"]
 featuredOrder: 4
 ---
 
-A sensorless field-oriented control (FOC) platform for brushless motors, built around STM32 motor control, a three-phase power stage, and gate-driver integration.
-
-The Electron and React console uses CBOR over USB CDC to show live motor speed, phase and d/q-axis currents, voltage, temperature, and faults. I also worked on the FreeRTOS device interface.
+Designed a sensorless field-oriented control platform for brushless motors, exploring STM32 motor control, three-phase power stages and gate-driver integration. Developed an Electron/React console with CBOR messaging over USB CDC for live motor speed, phase and dq-axis currents, voltage, temperature and fault telemetry; worked on the FreeRTOS device interface.
