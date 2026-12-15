@@ -2,6 +2,7 @@
 title: "trBPE: A Byte Pair Encoder tailored for Turkish"
 github: "https://github.com/amar-jay/trBPE"
 tags: ["DL", "Tokenization"]
+hidden: true
 ---
 
 The current landscape of Large Language Models (LLMs) predominantly caters to the English language. This bias can be attributed to extensive training on English datasets and the efficacy of tokenization. Notably, OpenAI tokenizer for GPT-4's excels in contextualizing tokens based on syllabic divisions, enhancing comprehension and generation capabilities.

@@ -2,6 +2,7 @@
 title: "NAT WSL"
 github: "https://github.com/amar-jay/nat_wsl"
 tags: ["Go", "networking"]
+hidden: true
 ---
 
 A from-scratch NAT / port-forwarding tool in Go for WSL. It exposes services running inside a WSL distro directly on the host's network IP using explicit, configurable port mappings — instead of relying on Windows' default NAT behavior.

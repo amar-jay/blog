@@ -2,7 +2,7 @@
 title: "Nebula UAV Ground Control Platform"
 github: "https://github.com/amar-jay/nebula"
 tags: ["robotics", "drone", "computer-vision", "ardupilot", "zeromq", "teknofest"]
-featuredOrder: 4
+featuredOrder: 3
 ---
 
 Drone control and automation system developed in 2025 by the **CGM MaTek Nebula Team** (sponsored by Çemberlitaş Gençlik Merkezi) for the Teknofest 2025 IHA competition.

@@ -2,6 +2,7 @@
 title: AI on Web
 github: https://github.com/amar-jay/first-onnx
 tags: ["DL", "AI", "web-dev"]
+hidden: true
 ---
 
 Running AI models on Web.

@@ -2,6 +2,7 @@
 title: Video Compress
 github: https://github.com/amar-jay/video_compress
 tags: ["compression", "ffmpeg", "Go"]
+hidden: true
 ---
 
 A simple web app to convert videos from H.264 to H.265 encoding, significantly reducing file size while maintaining quality.
